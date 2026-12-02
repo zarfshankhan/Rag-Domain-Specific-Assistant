@@ -21,8 +21,10 @@ st.title("📚 Smart Knowledge Assistant")
 st.caption("IT Support | Evidence-based answers with source citations")
 
 # API URL is still used for upload and sources
-api = st.sidebar.text_input(
-    "API URL",
+import os
+
+API_URL = os.getenv(
+    "API_BASE_URL",
     "http://127.0.0.1:8000"
 )
 

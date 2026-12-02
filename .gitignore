@@ -1,0 +1,19 @@
+
+# Virtual Environment
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+
+# Environment Secrets
+.env
+
+
+
+# Vector Database
+chroma_db/
+
+# IDE
+.vscode/
+

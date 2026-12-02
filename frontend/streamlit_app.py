@@ -1,3 +1,9 @@
+import sys
+from pathlib import Path
+
+# Add the main project folder to Python's search path
+ROOT_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT_DIR))
 
 import time
 import streamlit as st
